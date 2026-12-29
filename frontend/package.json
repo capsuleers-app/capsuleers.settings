@@ -10,7 +10,7 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@fontsource/nunito-sans": "^5.3.1",
+    "@fontsource/nunito-sans": "^6.0.0",
     "@wailsio/runtime": "^3.2.0",
     "lucide-vue-next": "^1.0.0",
     "vue": "^3.5.48"
